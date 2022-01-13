@@ -1,8 +1,8 @@
 ---
-title: "registry"
+title: "Registry"
 output: rmarkdown::html_vignette
 vignette: >
-  %\VignetteIndexEntry{registry}
+  %\VignetteIndexEntry{Registry}
   %\VignetteEngine{knitr::rmarkdown}
   %\VignetteEncoding{UTF-8}
 ---
