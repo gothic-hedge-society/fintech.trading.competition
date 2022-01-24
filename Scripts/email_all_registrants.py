@@ -31,10 +31,10 @@ with codecs.open(
 
 email_df = pd.read_csv(
     'C:\\Users\\vcm\\Desktop\\duke_fintech_trading_competition_2022\\' + \
-    'full_registry.csv'
+    'limbo_accounts.csv'
 )
 
-for i, row in full_registry.iterrows():
+for i, row in email_df.iterrows():
 
     print('emailing: ', row.email)
 
