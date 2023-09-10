@@ -7,6 +7,9 @@ output: html_document
 .dt-colnames {
 color: #fcba03;
 }
+.dataTables_paginate, tbody {
+background-color: white;
+}
 ```
 
 ```{r setup, include = FALSE}
